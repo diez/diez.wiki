@@ -1,5 +1,3 @@
-# IDE setup (macOS)
-
 **Note: the following instructions are for macOS _only_**
 
 ## iOS
